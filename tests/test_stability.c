@@ -3,7 +3,7 @@
 #include <string.h>
 
 
-void test_impl()
+void test_impl(void)
 {
   const char *script = "echo start\nls\necho end";
 
@@ -22,7 +22,7 @@ void test_impl()
 }
 
 
-int main()
+int main(void)
 {
   test_run(test_impl);
 }

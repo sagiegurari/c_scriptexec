@@ -1,5 +1,5 @@
 
-cmake_minimum_required(VERSION 3.7)
+cmake_minimum_required(VERSION 3.16)
 
 project(scriptexec C)
 
@@ -26,7 +26,6 @@ macro(add_external_lib)
   utils_add_external_github_lib(
     REPO_USERNAME sagiegurari
     REPO_NAME c_${ARGV0}
-    TAG_NAME ${ARGV1}
     LIBRARY_NAME ${ARGV0}
     LIBRARY_PARENT_DIRECTORY target
     )

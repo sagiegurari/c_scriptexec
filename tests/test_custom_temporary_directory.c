@@ -5,7 +5,7 @@
 #define TEMPORARY_DIRECTORY    "./tempscripts/"
 
 
-void test_impl()
+void test_impl(void)
 {
   struct ScriptExecOptions options = scriptexec_create_options();
 
@@ -25,7 +25,7 @@ void test_impl()
 }
 
 
-int main()
+int main(void)
 {
   test_run(test_impl);
 }

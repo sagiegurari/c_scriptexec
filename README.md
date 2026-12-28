@@ -26,12 +26,14 @@ This library enables to invoke complex multi command scripts with a single C api
 #include <stdlib.h>
 
 
-int main()
+int main(void)
 {
   // invoke the script with default options
   struct ScriptExecResult result = scriptexec_run("echo 1\necho 2\necho 3\necho 4");
 
   printf("Code: %d\nOutput:\n%s\nError:\n%s\n", result.code, result.out, result.err);
+  free(result.out);
+  free(result.err);
 
   // invoke the script with custom options
   struct ScriptExecOptions options = scriptexec_create_options();
@@ -45,6 +47,8 @@ int main()
 
   free(result.out);
   free(result.err);
+
+  return(0);
 }
 ```
 <!-- example source end -->
