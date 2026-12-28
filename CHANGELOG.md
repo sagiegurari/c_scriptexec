@@ -1,5 +1,13 @@
 ## CHANGELOG
 
+### v0.1.13 (2026-12-28)
+
+* Require CMake 3.16
+* Update GitHub Actions (checkout v4, CodeQL v3, macos-26-intel)
+* Fix void function prototypes
+* Fix unchecked allocations (string buffer, getcwd, joined and generated paths), shell quoting of current/working/temporary directory paths, empty runner/working/temporary directory options, NULL out/err results, and return the script exit code instead of the raw system() status
+* Fix memory leak in example and NULL handling in test assertions
+
 ### v0.1.12 (2023-08-14)
 
 * Add option to provide script temporary directory path instead of system temporary
