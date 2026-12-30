@@ -1,8 +1,6 @@
 # scriptexec
 
-[![CI](https://github.com/sagiegurari/c_scriptexec/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/sagiegurari/c_scriptexec/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/sagiegurari/c_scriptexec)](https://github.com/sagiegurari/c_scriptexec/releases)
-[![license](https://img.shields.io/github/license/sagiegurari/c_scriptexec)](https://github.com/sagiegurari/c_scriptexec/blob/master/LICENSE)
+[![CI](https://github.com/sagiegurari/c_scriptexec/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/sagiegurari/c_scriptexec/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/sagiegurari/c_scriptexec)](https://github.com/sagiegurari/c_scriptexec/releases) [![license](https://img.shields.io/github/license/sagiegurari/c_scriptexec)](https://github.com/sagiegurari/c_scriptexec/blob/master/LICENSE)
 
 > Invoke complex multi command scripts with a single C api call.
 
